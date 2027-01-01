@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drawdown Recovery Calculator | Legacy Trader</title><meta name="description" content="Find the gain needed to get back to your peak after a loss."><link rel="canonical" href="https://www.example.com/drawdown-recovery-calculator.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Drawdown Recovery Calculator | Legacy Trader"><meta property="og:description" content="Find the gain needed to get back to your peak after a loss."><meta property="og:url" content="https://www.example.com/drawdown-recovery-calculator.html"><meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+<script src="search-index.js"></script><script src="app.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Drawdown Recovery Calculator", "headline": "Drawdown Recovery Calculator", "description": "Find the gain needed to get back to your peak after a loss.", "url": "https://www.example.com/drawdown-recovery-calculator.html", "applicationCategory": "FinanceApplication", "operatingSystem": "Any"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.example.com/"}, {"@type": "ListItem", "position": 2, "name": "Drawdown Recovery Calculator", "item": "https://www.example.com/drawdown-recovery-calculator.html"}]}]}</script></head><body>
+<header><div class="bar"><a class="logo" href="index.html">Legacy Trader</a>
+<nav><a href="tools.html">Tools</a><a href="live-charts.html">Charts</a><a href="trading-journal.html">Journal</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav>
+<input id="search" type="search" placeholder="Search" aria-label="Search the site"><button id="mode" type="button">Light / Dark</button></div><div id="results"></div></header>
+<main><p class="crumbs"><a href="index.html">Home</a> / Drawdown Recovery Calculator</p><h1>Drawdown Recovery Calculator</h1><p class="lead">Find the gain needed to get back to your peak after a loss.</p>
+<div class="calc"><form id="f" onsubmit="return false"><label for="d">Drawdown (%)<input id="d" type="number" step="any" min="0" value="20"></label><label for="cap">Peak capital<input id="cap" type="number" step="any" min="0" value="100000"></label></form><div id="out" class="out" aria-live="polite"></div></div>
+<h2>How it is calculated</h2><p>Gain needed = drawdown ÷ (1 − drawdown).</p><h2>Example</h2><p>A 20% loss needs a 25% gain. A 50% loss needs a 100% gain.</p><h2>Common mistake</h2><p>Increasing trade size to win the money back quickly. This usually deepens the drawdown.</p></main>
+<footer><div class="foot"><p><a href="about.html">About</a> · <a href="glossary.html">Glossary</a> · <a href="faq.html">FAQ</a> · <a href="disclaimer.html">Risk disclaimer</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+<p>Trading carries a high risk of loss. Content is for education only and is not financial advice.</p></div></footer>
+<script>calc(function(){var d=n('d'),c=n('cap');need(d>0&&d<100&&c>0,'Drawdown must be between 0 and 100%.');
+ return [['Capital left',money(c*(1-d/100))],['Gain needed to recover',(d/(100-d)*100).toFixed(2)+'%']];});</script>
+</body></html>

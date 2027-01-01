@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pivot Point Calculator | Legacy Trader</title><meta name="description" content="Calculate classic pivot, support and resistance levels from the previous period."><link rel="canonical" href="https://www.example.com/pivot-point-calculator.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Pivot Point Calculator | Legacy Trader"><meta property="og:description" content="Calculate classic pivot, support and resistance levels from the previous period."><meta property="og:url" content="https://www.example.com/pivot-point-calculator.html"><meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+<script src="search-index.js"></script><script src="app.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Pivot Point Calculator", "headline": "Pivot Point Calculator", "description": "Calculate classic pivot, support and resistance levels from the previous period.", "url": "https://www.example.com/pivot-point-calculator.html", "applicationCategory": "FinanceApplication", "operatingSystem": "Any"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.example.com/"}, {"@type": "ListItem", "position": 2, "name": "Pivot Point Calculator", "item": "https://www.example.com/pivot-point-calculator.html"}]}]}</script></head><body>
+<header><div class="bar"><a class="logo" href="index.html">Legacy Trader</a>
+<nav><a href="tools.html">Tools</a><a href="live-charts.html">Charts</a><a href="trading-journal.html">Journal</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav>
+<input id="search" type="search" placeholder="Search" aria-label="Search the site"><button id="mode" type="button">Light / Dark</button></div><div id="results"></div></header>
+<main><p class="crumbs"><a href="index.html">Home</a> / Pivot Point Calculator</p><h1>Pivot Point Calculator</h1><p class="lead">Calculate classic pivot, support and resistance levels from the previous period.</p>
+<div class="calc"><form id="f" onsubmit="return false"><label for="h">Previous high<input id="h" type="number" step="any" min="0" value="110"></label><label for="l">Previous low<input id="l" type="number" step="any" min="0" value="100"></label><label for="c">Previous close<input id="c" type="number" step="any" min="0" value="105"></label></form><div id="out" class="out" aria-live="polite"></div></div>
+<h2>How it is calculated</h2><p>Pivot = (high + low + close) ÷ 3. R1 = 2P − low and S1 = 2P − high. R2 and S2 are the pivot plus or minus the range.</p><h2>Example</h2><p>High 110, low 100 and close 105 give a pivot of 105, R1 of 110 and S1 of 100.</p><h2>Common mistake</h2><p>Treating levels as certain turning points. They are reference areas only.</p></main>
+<footer><div class="foot"><p><a href="about.html">About</a> · <a href="glossary.html">Glossary</a> · <a href="faq.html">FAQ</a> · <a href="disclaimer.html">Risk disclaimer</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+<p>Trading carries a high risk of loss. Content is for education only and is not financial advice.</p></div></footer>
+<script>calc(function(){var h=n('h'),l=n('l'),c=n('c');need(h>=c&&c>=l&&l>0,'Close must be between low and high.');var p=(h+l+c)/3,g=h-l;
+ return [['R3',h+2*(p-l)],['R2',p+g],['R1',2*p-l],['Pivot',p],['S1',2*p-h],['S2',p-g],['S3',l-2*(h-p)]].map(function(x){return [x[0],x[1].toFixed(2)]});});</script>
+</body></html>

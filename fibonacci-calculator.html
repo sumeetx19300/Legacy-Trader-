@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fibonacci Retracement Calculator | Legacy Trader</title><meta name="description" content="Get retracement and extension levels for an up or down swing."><link rel="canonical" href="https://www.example.com/fibonacci-calculator.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Fibonacci Retracement Calculator | Legacy Trader"><meta property="og:description" content="Get retracement and extension levels for an up or down swing."><meta property="og:url" content="https://www.example.com/fibonacci-calculator.html"><meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+<script src="search-index.js"></script><script src="app.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Fibonacci Retracement Calculator", "headline": "Fibonacci Retracement Calculator", "description": "Get retracement and extension levels for an up or down swing.", "url": "https://www.example.com/fibonacci-calculator.html", "applicationCategory": "FinanceApplication", "operatingSystem": "Any"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.example.com/"}, {"@type": "ListItem", "position": 2, "name": "Fibonacci Retracement Calculator", "item": "https://www.example.com/fibonacci-calculator.html"}]}]}</script></head><body>
+<header><div class="bar"><a class="logo" href="index.html">Legacy Trader</a>
+<nav><a href="tools.html">Tools</a><a href="live-charts.html">Charts</a><a href="trading-journal.html">Journal</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav>
+<input id="search" type="search" placeholder="Search" aria-label="Search the site"><button id="mode" type="button">Light / Dark</button></div><div id="results"></div></header>
+<main><p class="crumbs"><a href="index.html">Home</a> / Fibonacci Retracement Calculator</p><h1>Fibonacci Retracement Calculator</h1><p class="lead">Get retracement and extension levels for an up or down swing.</p>
+<div class="calc"><form id="f" onsubmit="return false"><label for="side">Trend<select id="side"><option value="1">Uptrend</option><option value="-1">Downtrend</option></select></label><label for="h">Swing high<input id="h" type="number" step="any" min="0" value="200"></label><label for="l">Swing low<input id="l" type="number" step="any" min="0" value="100"></label></form><div id="out" class="out" aria-live="polite"></div></div>
+<h2>How it is calculated</h2><p>Retracements are measured back from the end of the swing as a share of its range. Extensions project beyond it.</p><h2>Example</h2><p>In an upswing from 100 to 200, the 38.2% retracement is 161.80.</p><h2>Common mistake</h2><p>Picking different swing points after the fact so the levels match what happened.</p></main>
+<footer><div class="foot"><p><a href="about.html">About</a> · <a href="glossary.html">Glossary</a> · <a href="faq.html">FAQ</a> · <a href="disclaimer.html">Risk disclaimer</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+<p>Trading carries a high risk of loss. Content is for education only and is not financial advice.</p></div></footer>
+<script>calc(function(){var d=n('side'),h=n('h'),l=n('l');need(h>l&&l>0,'High must be above low.');var g=h-l;
+ var a=[.236,.382,.5,.618,.786].map(function(r){return [(r*100).toFixed(1)+'% retracement',(d>0?h-g*r:l+g*r).toFixed(2)]});
+ [1.272,1.618].forEach(function(r){a.push([(r*100).toFixed(1)+'% extension',(d>0?l+g*r:h-g*r).toFixed(2)])});return a;});</script>
+</body></html>

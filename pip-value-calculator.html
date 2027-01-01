@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pip Value Calculator | Legacy Trader</title><meta name="description" content="Convert a move in pips into money for a forex position."><link rel="canonical" href="https://www.example.com/pip-value-calculator.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Pip Value Calculator | Legacy Trader"><meta property="og:description" content="Convert a move in pips into money for a forex position."><meta property="og:url" content="https://www.example.com/pip-value-calculator.html"><meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+<script src="search-index.js"></script><script src="app.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Pip Value Calculator", "headline": "Pip Value Calculator", "description": "Convert a move in pips into money for a forex position.", "url": "https://www.example.com/pip-value-calculator.html", "applicationCategory": "FinanceApplication", "operatingSystem": "Any"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.example.com/"}, {"@type": "ListItem", "position": 2, "name": "Pip Value Calculator", "item": "https://www.example.com/pip-value-calculator.html"}]}]}</script></head><body>
+<header><div class="bar"><a class="logo" href="index.html">Legacy Trader</a>
+<nav><a href="tools.html">Tools</a><a href="live-charts.html">Charts</a><a href="trading-journal.html">Journal</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav>
+<input id="search" type="search" placeholder="Search" aria-label="Search the site"><button id="mode" type="button">Light / Dark</button></div><div id="results"></div></header>
+<main><p class="crumbs"><a href="index.html">Home</a> / Pip Value Calculator</p><h1>Pip Value Calculator</h1><p class="lead">Convert a move in pips into money for a forex position.</p>
+<div class="calc"><form id="f" onsubmit="return false"><label for="u">Position size (units)<input id="u" type="number" step="any" min="0" value="10000"></label><label for="ps">Pip size<select id="ps"><option value="0.0001">0.0001 (most pairs)</option><option value="0.01">0.01 (yen pairs)</option></select></label><label for="mv">Move in pips<input id="mv" type="number" step="any" min="0" value="25"></label><label for="fx">1 unit of quote currency in your currency<input id="fx" type="number" step="any" min="0" value="1"></label></form><div id="out" class="out" aria-live="polite"></div></div>
+<h2>How it is calculated</h2><p>Pip value = units × pip size × conversion rate from the quote currency.</p><h2>Example</h2><p>10,000 units of a pair quoted in USD, in a USD account, is 1 USD per pip.</p><h2>Common mistake</h2><p>Forgetting the conversion rate when your account currency differs from the quote currency. Check which forex products are legal where you live.</p></main>
+<footer><div class="foot"><p><a href="about.html">About</a> · <a href="glossary.html">Glossary</a> · <a href="faq.html">FAQ</a> · <a href="disclaimer.html">Risk disclaimer</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+<p>Trading carries a high risk of loss. Content is for education only and is not financial advice.</p></div></footer>
+<script>calc(function(){var u=n('u'),s=n('ps'),m=n('mv'),f=n('fx');need(u>0&&f>0,'Enter a size and conversion rate.');var v=u*s*f;
+ return [['Value of 1 pip',v.toFixed(2)],['Value of the move',(v*m).toFixed(2)]];});</script>
+</body></html>
